@@ -1,70 +1,59 @@
-# Getting Started with Create React App
+# Goomti Retention Dashboard — React App
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+Interactive customer retention analysis and re-engagement 
+revenue calculator built with React, using real customer 
+data from Goomti Restaurant.
 
-## Available Scripts
+## 🔗 Live Demo
+[View Retention Dashboard](https://goomti-react-retention.vercel.app/)
 
-In the project directory, you can run:
+## Features
+- **Interactive calculator** — 3 sliders update revenue 
+  projections in real time with zero page reload
+- **Donut chart** — visual 87%/13% repeat vs one-time split
+- **Retention model** — bar chart showing revenue at 
+  different return rates (5% to 30%)
+- **Industry benchmark table** — Goomti vs casual dining 
+  averages across 4 key metrics
+- **Historical orders** — Jan–Mar 2026 delivery vs pickup trend
+- **Dynamic insights** — insight boxes update automatically 
+  as you adjust the sliders
 
-### `npm start`
+## Key Finding
+87% of customers never returned. Winning back just 10% of 
+108 dormant customers generates £487/month at zero 
+acquisition cost.
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+## The Calculator
+Users can adjust 3 variables:
+- % of dormant customers returning (1–50%)
+- Average order value (£20–£80)
+- Size of dormant customer pool (50–200)
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+Revenue projection updates instantly using React state — 
+no button click required.
 
-### `npm test`
+## New React Concepts (vs previous projects)
+- **useState for interactive UI** — sliders control 3 
+  separate state values simultaneously
+- **Derived calculations** — revenue and customer count 
+  calculated automatically from state on every render
+- **No data loading needed** — all values hardcoded from 
+  real business analysis (customer data was summary-level, 
+  not row-level)
+- **PieChart** — first use of Recharts PieChart component
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+## Tech Stack
+React · Recharts · JavaScript · CSS-in-JS
 
-### `npm run build`
+## Part of
+This is Project 4 of the Goomti React Analytics Portfolio.
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+| Project | Link |
+|---|---|
+| 1. Interactive Dashboard | [view](https://goomti-react-dashboard-ihxd.vercel.app) |
+| 2. Menu Explorer | [view](https://goomti-react-menu-explorer-wx9w.vercel.app) |
+| 3. Sales Tracker | [view](https://goomti-react-sales-tracker-a728.vercel.app) |
+| 4. Retention Dashboard | [view](https://goomti-react-retention.vercel.app) |
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
-
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
-
-### `npm run eject`
-
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
-
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+Full portfolio: [github.com/Piyush-2003](https://github.com/Piyush-2003)
